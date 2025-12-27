@@ -1,0 +1,10 @@
+/Users/melodyleonard/Documents/project/rust/simple-game/hello/target/debug/deps/assert_cmd-b02246b58a0a1588.d: /Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/lib.rs /Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/assert.rs /Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/cargo.rs /Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/cmd.rs /Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/output.rs /Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/../README.md
+
+/Users/melodyleonard/Documents/project/rust/simple-game/hello/target/debug/deps/libassert_cmd-b02246b58a0a1588.rmeta: /Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/lib.rs /Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/assert.rs /Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/cargo.rs /Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/cmd.rs /Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/output.rs /Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/../README.md
+
+/Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/lib.rs:
+/Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/assert.rs:
+/Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/cargo.rs:
+/Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/cmd.rs:
+/Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/output.rs:
+/Users/melodyleonard/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-1.0.8/src/../README.md:
